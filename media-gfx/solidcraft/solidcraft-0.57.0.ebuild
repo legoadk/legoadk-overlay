@@ -15,16 +15,14 @@ CRATES="
 	accesskit_windows@0.35.2
 	accesskit_winit@0.34.2
 	addr2line@0.26.1
+	addr2line@0.27.1
 	adler2@2.0.1
 	aead@0.5.2
 	aes-gcm@0.10.3
 	aes-kw@0.2.1
 	aes@0.8.4
-	aes@0.9.4
 	ahash@0.8.12
 	aho-corasick@1.1.5
-	alloc-no-stdlib@2.0.4
-	alloc-stdlib@0.2.4
 	allocator-api2@0.2.21
 	ambient-authority@0.0.2
 	android-activity@0.6.1
@@ -54,6 +52,7 @@ CRATES="
 	atspi-proxies@0.13.0
 	atspi@0.29.0
 	autocfg@1.5.1
+	backtrace@0.3.77
 	base16ct@0.2.0
 	base64@0.22.1
 	base64@0.23.1
@@ -69,12 +68,10 @@ CRATES="
 	block-buffer@0.10.4
 	block-buffer@0.12.1
 	block-padding@0.3.3
-	block-padding@0.4.2
 	block2@0.5.1
 	block2@0.6.2
 	blocking@1.7.0
 	blowfish@0.9.1
-	brotli-decompressor@5.0.3
 	buffer-redux@1.1.0
 	bumpalo@3.20.3
 	bytemuck@1.25.2
@@ -101,9 +98,9 @@ CRATES="
 	cap-primitives@4.0.3
 	cap-std@4.0.3
 	cast5@0.11.1
+	castaway@0.2.4
 	cavalier_contours@0.9.0
 	cbc@0.1.2
-	cbc@0.2.1
 	cc@1.6.0
 	cfb-mode@0.8.2
 	cfg-if@1.0.5
@@ -116,7 +113,6 @@ CRATES="
 	ciborium-ll@0.2.2
 	ciborium@0.2.2
 	cipher@0.4.4
-	cipher@0.5.2
 	clipboard-win@5.4.1
 	cmac@0.7.2
 	cobs@0.3.0
@@ -124,9 +120,12 @@ CRATES="
 	color@0.3.3
 	color_quant@1.1.0
 	combine@4.6.8
+	compact_str@0.10.0
 	concurrent-queue@2.5.0
 	const-oid@0.10.2
 	const-oid@0.9.6
+	const-random-macro@0.1.18
+	const-random@0.1.20
 	convert_case@0.10.0
 	core-foundation-sys@0.8.7
 	core-foundation@0.10.1
@@ -136,22 +135,21 @@ CRATES="
 	core_detect@1.0.0
 	coset@0.4.2
 	cpp_demangle@0.5.1
-	cpubits@0.1.1
 	cpufeatures@0.2.17
 	cpufeatures@0.3.1
-	cranelift-assembler-x64-meta@0.135.9
-	cranelift-assembler-x64@0.135.9
-	cranelift-bforest@0.135.9
-	cranelift-bitset@0.135.9
-	cranelift-codegen-meta@0.135.9
-	cranelift-codegen-shared@0.135.9
-	cranelift-codegen@0.135.9
-	cranelift-control@0.135.9
-	cranelift-entity@0.135.9
-	cranelift-frontend@0.135.9
-	cranelift-isle@0.135.9
-	cranelift-native@0.135.9
-	cranelift-srcgen@0.135.9
+	cranelift-assembler-x64-meta@0.135.11
+	cranelift-assembler-x64@0.135.11
+	cranelift-bforest@0.135.11
+	cranelift-bitset@0.135.11
+	cranelift-codegen-meta@0.135.11
+	cranelift-codegen-shared@0.135.11
+	cranelift-codegen@0.135.11
+	cranelift-control@0.135.11
+	cranelift-entity@0.135.11
+	cranelift-frontend@0.135.11
+	cranelift-isle@0.135.11
+	cranelift-native@0.135.11
+	cranelift-srcgen@0.135.11
 	crc24@0.1.6
 	crc32fast@1.5.2
 	crossbeam-channel@0.5.17
@@ -196,7 +194,6 @@ CRATES="
 	dsa@0.6.3
 	dyn-clone@1.0.20
 	eax@0.5.0
-	ecb@0.2.1
 	ecdsa@0.16.9
 	ed25519-dalek@2.2.0
 	ed25519@2.2.3
@@ -256,6 +253,7 @@ CRATES="
 	ghash@0.5.1
 	gif@0.14.2
 	gimli@0.33.0
+	gimli@0.34.0
 	gl_generator@0.14.0
 	glifo@0.3.0
 	glow@0.17.0
@@ -304,7 +302,6 @@ CRATES="
 	indexmap@2.14.2
 	inflections@1.1.1
 	inout@0.1.4
-	inout@0.2.6
 	interprocess@2.4.8
 	io-extras@0.19.0
 	io-lifetimes@2.0.4
@@ -343,11 +340,9 @@ CRATES="
 	litrs@1.0.0
 	lock_api@0.4.14
 	log@0.4.34
-	lopdf@0.45.0
 	mach2@0.6.0
 	maybe-owned@0.3.4
 	md-5@0.10.6
-	md-5@0.11.0
 	memchr@2.8.3
 	memfd@0.6.6
 	memmap2@0.9.11
@@ -358,13 +353,14 @@ CRATES="
 	moxcms@0.8.1
 	muda@0.21.2
 	multiversion_no_op@1.0.0
-	naga-types@30.0.1
-	naga@30.0.1
+	naga-types@30.0.2
+	naga@30.0.2
 	ndk-context@0.1.1
 	ndk-sys@0.6.0+11769913
 	ndk@0.9.0
 	nix@0.29.0
 	nix@0.31.3
+	no-std-compat@0.4.1
 	nohash-hasher@0.2.0
 	nom@8.0.0
 	ntapi@0.4.3
@@ -408,6 +404,7 @@ CRATES="
 	objc2@0.5.3
 	objc2@0.6.5
 	object@0.39.1
+	object@0.40.0
 	ocb3@0.1.0
 	once_cell@1.21.4
 	opaque-debug@0.3.1
@@ -460,8 +457,8 @@ CRATES="
 	proc-macro2@1.0.107
 	profiling@1.0.18
 	proptest@1.12.0
-	pulley-interpreter@48.0.9
-	pulley-macros@48.0.9
+	pulley-interpreter@48.0.11
+	pulley-macros@48.0.11
 	pxfm@0.1.30
 	quick-error@2.0.1
 	quick-xml@0.41.0
@@ -476,7 +473,6 @@ CRATES="
 	rand_core@0.6.4
 	rand_xorshift@0.5.0
 	range-alloc@0.1.5
-	rangemap@1.8.0
 	raw-window-handle@0.6.2
 	raw-window-metal@1.1.0
 	rayon-core@1.13.0
@@ -499,6 +495,8 @@ CRATES="
 	rfc6979@0.4.0
 	rfd@0.17.2
 	rgb@0.8.53
+	rhai@1.27.0
+	rhai_codegen@3.3.0
 	ring@0.17.14
 	ripemd@0.1.3
 	robust@1.2.0
@@ -566,7 +564,8 @@ CRATES="
 	slab@0.4.12
 	slotmap@1.1.1
 	smallvec@1.16.2
-	smed-client@0.1.0
+	smartstring@1.0.1
+	smed-client@0.2.0
 	smithay-client-toolkit@0.19.2
 	smithay-client-toolkit@0.20.0
 	smithay-clipboard@0.7.3
@@ -574,6 +573,7 @@ CRATES="
 	snafu-derive@0.9.2
 	snafu@0.9.2
 	spade@2.15.1
+	spin@0.5.2
 	spin@0.9.9
 	spirv@0.4.0+sdk-1.4.341.0
 	spki@0.7.3
@@ -581,7 +581,6 @@ CRATES="
 	static_aabb2d_index@2.1.0
 	static_assertions@1.1.0
 	strict-num@0.1.1
-	stringprep@0.1.5
 	strsim@0.11.1
 	strum@0.27.2
 	strum_macros@0.27.2
@@ -596,11 +595,13 @@ CRATES="
 	target-lexicon@0.13.5
 	tempfile@3.27.0
 	termcolor@1.4.1
+	thin-vec@0.2.21
 	thiserror-impl@1.0.69
 	thiserror-impl@2.0.21
 	thiserror@1.0.69
 	thiserror@2.0.21
 	tiff@0.11.3
+	tiny-keccak@2.0.2
 	tiny-skia-path@0.12.0
 	tiny-skia@0.12.0
 	tinystr@0.8.4
@@ -664,20 +665,20 @@ CRATES="
 	wasmparser@0.254.2
 	wasmparser@0.263.0
 	wasmprinter@0.254.2
-	wasmtime-environ@48.0.9
-	wasmtime-internal-cache@48.0.9
-	wasmtime-internal-component-macro@48.0.9
-	wasmtime-internal-component-util@48.0.9
-	wasmtime-internal-core@48.0.9
-	wasmtime-internal-cranelift@48.0.9
-	wasmtime-internal-fiber@48.0.9
-	wasmtime-internal-jit-debug@48.0.9
-	wasmtime-internal-jit-icache-coherence@48.0.9
-	wasmtime-internal-unwinder@48.0.9
-	wasmtime-internal-versioned-export-macros@48.0.9
-	wasmtime-internal-winch@48.0.9
-	wasmtime-internal-wit-bindgen@48.0.9
-	wasmtime@48.0.9
+	wasmtime-environ@48.0.11
+	wasmtime-internal-cache@48.0.11
+	wasmtime-internal-component-macro@48.0.11
+	wasmtime-internal-component-util@48.0.11
+	wasmtime-internal-core@48.0.11
+	wasmtime-internal-cranelift@48.0.11
+	wasmtime-internal-fiber@48.0.11
+	wasmtime-internal-jit-debug@48.0.11
+	wasmtime-internal-jit-icache-coherence@48.0.11
+	wasmtime-internal-unwinder@48.0.11
+	wasmtime-internal-versioned-export-macros@48.0.11
+	wasmtime-internal-winch@48.0.11
+	wasmtime-internal-wit-bindgen@48.0.11
+	wasmtime@48.0.11
 	wast@263.0.0
 	wat@1.263.0
 	wayland-backend@0.3.17
@@ -696,22 +697,21 @@ CRATES="
 	webbrowser@1.2.4
 	webpki-root-certs@1.0.10
 	weezl@0.1.12
-	weezl@0.2.1
-	wgpu-core-deps-apple@30.0.1
-	wgpu-core-deps-emscripten@30.0.1
-	wgpu-core-deps-wasm@30.0.1
-	wgpu-core-deps-windows-linux-android@30.0.1
-	wgpu-core@30.0.1
-	wgpu-hal@30.0.1
-	wgpu-naga-bridge@30.0.1
-	wgpu-types@30.0.1
-	wgpu@30.0.1
+	wgpu-core-deps-apple@30.0.2
+	wgpu-core-deps-emscripten@30.0.2
+	wgpu-core-deps-wasm@30.0.2
+	wgpu-core-deps-windows-linux-android@30.0.2
+	wgpu-core@30.0.2
+	wgpu-hal@30.0.2
+	wgpu-naga-bridge@30.0.2
+	wgpu-types@30.0.2
+	wgpu@30.0.2
 	widestring@1.2.1
 	winapi-i686-pc-windows-gnu@0.4.0
 	winapi-util@0.1.11
 	winapi-x86_64-pc-windows-gnu@0.4.0
 	winapi@0.3.9
-	winch-codegen@48.0.9
+	winch-codegen@48.0.11
 	windows-collections@0.3.2
 	windows-core@0.62.2
 	windows-future@0.3.2
@@ -816,7 +816,7 @@ LICENSE="|| ( Apache-2.0 MIT )"
 # Dependent crate licenses
 LICENSE+="
 	0BSD Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD Boost-1.0
-	CDLA-Permissive-2.0 ISC MIT Unicode-3.0 ZLIB
+	CC0-1.0 CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0 ZLIB
 "
 
 SLOT="0"
