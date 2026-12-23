@@ -1,6 +1,6 @@
 EAPI=8
 
-RUST_MIN_VER="1.95.0"
+RUST_MIN_VER="1.98.0"
 
 CRATES="
 	accesskit@0.25.2
@@ -854,7 +854,7 @@ KEYWORDS="~amd64"
 
 RESTRICT="test bindist"
 
-DEPEND="
+RDEPEND="
 	dev-libs/wayland
 	media-libs/fontconfig
 	media-libs/vulkan-loader
@@ -865,25 +865,37 @@ DEPEND="
 	x11-libs/libxcb
 	x11-libs/libxkbcommon
 	virtual/opengl
+	virtual/libudev
+	sys-apps/dbus
 "
 
-RDEPEND="${DEPEND}"
+DEPEND="${RDEPEND}"
 BDEPEND="
 	virtual/pkgconfig
 "
 
 QA_FLAGS_IGNORED="usr/bin/${PN} usr/bin/${PN}-cli"
 
-src_unpack() {
-	cargo_src_unpack
+src_prepare() {
+	default
+
+	# Cargo.toml's [patch.crates-io] pulls wgpu/naga from git; the eclass's
+	# [patch."<git url>"] config can't redirect that, so use the unpacked sources.
+	local uri commit dir
+	IFS=';' read -r uri commit dir <<< "${GIT_CRATES[wgpu]}"
+	local wgpu_root="${WORKDIR}/wgpu-${commit}"
+
+	sed -i -E \
+		-e "s|^(wgpu[[:space:]]*=[[:space:]]*)\{ git = [^}]+\}|\1{ path = \"${wgpu_root}/wgpu\" }|" \
+		-e "s|^(naga[[:space:]]*=[[:space:]]*)\{ git = [^}]+\}|\1{ path = \"${wgpu_root}/naga\" }|" \
+		Cargo.toml || die
+
+	grep -q "path = \"${wgpu_root}/wgpu\"" Cargo.toml || die "wgpu [patch] rewrite failed"
+	grep -q "path = \"${wgpu_root}/naga\"" Cargo.toml || die "naga [patch] rewrite failed"
 }
 
 src_configure() {
-	cargo_src_configure -p "${PN}" -p "${PN}-cli" --locked
-}
-
-src_compile() {
-	cargo_src_compile -p "${PN}" -p "${PN}-cli"
+	cargo_src_configure -p "${PN}" -p "${PN}-cli"
 }
 
 src_install() {
