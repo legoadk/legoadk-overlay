@@ -547,6 +547,7 @@ CRATES="
 	schemars_derive@1.2.3
 	scoped-tls@1.0.1
 	scopeguard@1.2.0
+	scx-cadir-model@0.1.0
 	sec1@0.7.3
 	secret-service@4.0.0
 	security-framework-sys@2.17.0
@@ -909,7 +910,7 @@ src_install() {
 	insinto /usr/share/mime/packages
 	newins "assets/platforms/linux/${app_id}.mime.xml" "${app_id}.xml"
 
-	sed -e "s/@VERSION@/${PV}/g" -e 's/@DATE@/2026-12-27/g' \
+	sed -e "s/@VERSION@/${PV}/g" -e 's/@DATE@/2026-12-30/g' \
 		"assets/platforms/linux/${app_id}.metainfo.xml.in" > "${T}/${app_id}.metainfo.xml" || die
 	insinto /usr/share/metainfo
 	doins "${T}/${app_id}.metainfo.xml"
