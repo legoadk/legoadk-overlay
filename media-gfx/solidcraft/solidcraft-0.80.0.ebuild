@@ -1,7 +1,7 @@
 EAPI=8
 
 RUST_MIN_VER="1.100.0"
-RELEASE_DATE="2026-12-31"
+RELEASE_DATE="2027-01-01"
 
 CRATES="
 	accesskit@0.25.2
@@ -88,8 +88,6 @@ CRATES="
 	cadmpeg-core@0.7.13
 	cadmpeg-derive@0.7.13
 	cadmpeg-ir@0.7.13
-	cadmpeg-measure@0.7.13
-	cadmpeg-registry@0.7.13
 	cadmpeg-tessellate@0.7.13
 	calloop-wayland-source@0.3.0
 	calloop@0.13.0
